@@ -16,7 +16,7 @@ Script 1:
 ```
 I found the dot product enormously useful as it saves the trouble of doing the much more tedious vect1[0] * vect2[0] + ..... every time to find the dot product for vector comparison. I mapped this out by drawing a cartesian plane on paper and working out what exactly my program had to do in order to achieve the desired comparison
 
-<img width="835" height="593" alt="Cartesian Plane Working" src="https://github.com/user-attachments/assets/a9c7e67d-e9a7-4ecb-9945-0336620cad95" />
+<img width="418" alt="Cartesian Plane Working" src="https://github.com/user-attachments/assets/a9c7e67d-e9a7-4ecb-9945-0336620cad95" />
 
 
 This led to the creation of script 2, to calculate the dot product of 2 different vectors in respect to the first vector. This was the first step in creating an artificial neuron.
